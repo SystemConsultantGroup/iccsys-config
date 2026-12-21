@@ -3,11 +3,11 @@ kind: Kustomization
 namespace: iccsys-prod
 nameSuffix: -prod
 resources:
-  - ../../base
-  - namespace.yaml
-  - secret.yaml
-  - ingress.yaml
+- ../../base
+- namespace.yaml
+- secret.yaml
+- ingress.yaml
 images:
-  - name: scgskku/iccsys
-    newName: scgskku/iccsys-prod
-    newTag: latest
+- name: scgskku/iccsys
+  newName: scgskku/iccsys-prod
+  newTag: 85f6da50c9a545c90b662cdc36342a84e48c623a-50806553823-1
