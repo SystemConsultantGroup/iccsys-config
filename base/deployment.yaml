@@ -34,6 +34,9 @@ spec:
             periodSeconds: 5
             timeoutSeconds: 3
             failureThreshold: 3
+          env:
+            - name: TRUST_PROXY
+              value: "1"
           envFrom:
             - secretRef:
                 name: iccsys-secret
