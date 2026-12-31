@@ -9,10 +9,10 @@ metadata:
 spec:
   tls:
     - hosts:
-        - undergrad.icc.skku.ac.kr
+        - icc.skku.ac.kr
       secretName: gitops-tls
   rules:
-    - host: undergrad.icc.skku.ac.kr
+    - host: icc.skku.ac.kr
       http:
         paths:
           - path: /
