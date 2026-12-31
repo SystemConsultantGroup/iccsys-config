@@ -3,29 +3,29 @@ kind: Kustomization
 namespace: iccsys-qa
 nameSuffix: -qa
 resources:
-  - ../../base
-  - namespace.yaml
-  - secret.yaml
-  - ingress.yaml
+- ../../base
+- namespace.yaml
+- secret.yaml
+- ingress.yaml
 patches:
-  - patch: |-
-      apiVersion: apps/v1
-      kind: Deployment
-      metadata:
-        name: iccsys
-      spec:
-        template:
-          spec:
-            containers:
-              - name: iccsys
-                env:
-                  - name: OTEL_SERVICE_NAME
-                    value: iccsys-qa
-                  - name: OTEL_EXPORTER_OTLP_ENDPOINT
-                    value: http://alloy.iccsys-observability-test.svc.cluster.local:4318
-                  - name: OTEL_EXPORTER_OTLP_PROTOCOL
-                    value: http/protobuf
+- patch: |-
+    apiVersion: apps/v1
+    kind: Deployment
+    metadata:
+      name: iccsys
+    spec:
+      template:
+        spec:
+          containers:
+            - name: iccsys
+              env:
+                - name: OTEL_SERVICE_NAME
+                  value: iccsys-qa
+                - name: OTEL_EXPORTER_OTLP_ENDPOINT
+                  value: http://alloy.iccsys-observability-test.svc.cluster.local:4318
+                - name: OTEL_EXPORTER_OTLP_PROTOCOL
+                  value: http/protobuf
 images:
-  - name: scgskku/iccsys
-    newName: scgskku/iccsys-qa
-    newTag: 1d53ea82d0755d1854930ff245e789c29ed492d5-52747777857-1
+- name: scgskku/iccsys
+  newName: scgskku/iccsys-qa
+  newTag: 0d76bbc27afac9c42f6f12359f67b25d8502cb90-52985972105-1
