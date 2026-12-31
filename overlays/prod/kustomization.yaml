@@ -10,4 +10,4 @@ resources:
 images:
 - name: scgskku/iccsys
   newName: scgskku/iccsys-prod
-  newTag: 0c4727041fd847b5015c48272fab7127587977f6-52977501749-1
+  newTag: 2d8efdbaa38ad2dcf3a177d6fc17e3e82ccecbeb-52982874713-1
